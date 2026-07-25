@@ -376,6 +376,12 @@ cat /sys/class/drm/card*/device/gpu_busy_percent
 
 ---
 
+## After it's working — seeing and managing the fleet
+
+Once the box is serving, the day-to-day question stops being "how do I get it running" and becomes "*what's actually loaded, is it healthy, and is the context I set the context that's really running?*" I built **[HELM](https://github.com/burrellka/HELM)** for exactly that — a self-hosted web control plane over Lemonade: an honest dashboard (the real memory pool, derived per-slot context, live throughput, crash detection), safe load / unload / pin controls, and a grounded model advisor. Same spirit as this guide — *show me it's true, don't guess* — and it runs fully read-only if you just want to look before you touch. Entirely optional; the setup above stands on its own.
+
+---
+
 ## Corrections welcome
 
 I am not an expert. Some of this is certainly suboptimal, and parts will go stale as Lemonade, ROCm, and the kernel drivers move. Please open an issue if:
